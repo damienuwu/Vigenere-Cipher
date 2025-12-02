@@ -1,0 +1,18 @@
+# IDE/OS configuration files
+.vscode/        # Ignore the entire VS Code configuration directory
+*.suo           # Visual Studio User Options file
+*.user          # Visual Studio User file
+*.vcproj.user   # Visual C++ project user file
+*.ncb           # Visual C++ non-compile browser database
+
+# Executables and object files
+*.exe           # Ignore Windows executables
+*.o             # Ignore object files (intermediate build files)
+*.out           # Ignore generic output files
+*.pdb           # Program database files
+
+# Log files
+*.log
+
+# Windows thumbnail cache
+Thumbs.db
